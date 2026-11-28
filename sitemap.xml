@@ -25,6 +25,120 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/qr-code-generator" />
   </url>
   <url>
+    <loc>https://frugaldomain.online/en/tools/token-calculator</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/token-calculator" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/token-calculator" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/token-calculator" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/en/tools/agents-md</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/agents-md" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/agents-md" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/agents-md" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/en/tools/tool-schema</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/tool-schema" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/tool-schema" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/tool-schema" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/en/tools/prompt-library</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/prompt-library" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/prompt-library" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/prompt-library" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/en/tools/jsonl-validator</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/jsonl-validator" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/jsonl-validator" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/jsonl-validator" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/en/tools/arabic-text</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/arabic-text" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/arabic-text" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/arabic-text" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/en/tools/json-toolkit</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/json-toolkit" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/json-toolkit" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/json-toolkit" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/en/tools/text-diff</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/text-diff" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/text-diff" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/text-diff" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/en/tools/jwt-decoder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/jwt-decoder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/jwt-decoder" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/jwt-decoder" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/en/tools/cron-builder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/cron-builder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/cron-builder" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/cron-builder" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/en/tools/mock-data</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/mock-data" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/mock-data" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/mock-data" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/en/tools/svg-toolkit</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/svg-toolkit" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/svg-toolkit" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/svg-toolkit" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/en/tools/favicon-generator</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/favicon-generator" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/favicon-generator" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/favicon-generator" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/en/tools/og-image</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/og-image" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/og-image" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/og-image" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/en/tools/code-image</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/code-image" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/code-image" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/code-image" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/en/tools/component-playground</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/component-playground" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/component-playground" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/component-playground" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/en/tools/component-library</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/component-library" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/component-library" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/component-library" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/en/tools/jpg-to-png</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/jpg-to-png" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/jpg-to-png" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/jpg-to-png" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/en/tools/png-to-webp</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/png-to-webp" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/png-to-webp" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/png-to-webp" />
+  </url>
+  <url>
     <loc>https://frugaldomain.online/en/about</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/about" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/about" />
@@ -77,6 +191,120 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/qr-code-generator" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/qr-code-generator" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/qr-code-generator" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/ar/tools/token-calculator</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/token-calculator" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/token-calculator" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/token-calculator" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/ar/tools/agents-md</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/agents-md" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/agents-md" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/agents-md" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/ar/tools/tool-schema</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/tool-schema" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/tool-schema" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/tool-schema" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/ar/tools/prompt-library</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/prompt-library" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/prompt-library" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/prompt-library" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/ar/tools/jsonl-validator</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/jsonl-validator" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/jsonl-validator" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/jsonl-validator" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/ar/tools/arabic-text</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/arabic-text" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/arabic-text" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/arabic-text" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/ar/tools/json-toolkit</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/json-toolkit" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/json-toolkit" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/json-toolkit" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/ar/tools/text-diff</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/text-diff" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/text-diff" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/text-diff" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/ar/tools/jwt-decoder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/jwt-decoder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/jwt-decoder" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/jwt-decoder" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/ar/tools/cron-builder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/cron-builder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/cron-builder" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/cron-builder" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/ar/tools/mock-data</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/mock-data" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/mock-data" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/mock-data" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/ar/tools/svg-toolkit</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/svg-toolkit" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/svg-toolkit" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/svg-toolkit" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/ar/tools/favicon-generator</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/favicon-generator" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/favicon-generator" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/favicon-generator" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/ar/tools/og-image</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/og-image" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/og-image" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/og-image" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/ar/tools/code-image</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/code-image" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/code-image" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/code-image" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/ar/tools/component-playground</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/component-playground" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/component-playground" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/component-playground" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/ar/tools/component-library</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/component-library" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/component-library" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/component-library" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/ar/tools/jpg-to-png</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/jpg-to-png" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/jpg-to-png" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/jpg-to-png" />
+  </url>
+  <url>
+    <loc>https://frugaldomain.online/ar/tools/png-to-webp</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://frugaldomain.online/en/tools/png-to-webp" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://frugaldomain.online/ar/tools/png-to-webp" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frugaldomain.online/en/tools/png-to-webp" />
   </url>
   <url>
     <loc>https://frugaldomain.online/ar/about</loc>
