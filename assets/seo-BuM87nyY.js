@@ -1,0 +1,1 @@
+import"./index-BwGp4ABK.js";var e={overview:`adminOverview`,users:`adminUsers`,messages:`adminMessages`,security:`adminSecurity`},t={overview:`accountTitle`,login:`loginTitle`,register:`registerTitle`,"forgot-password":`forgotTitle`,"reset-password":`resetTitle`};export{e as n,t};
