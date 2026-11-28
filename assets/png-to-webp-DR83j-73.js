@@ -1,1 +1,0 @@
-import{t as e}from"./ImageConvert-D3EMW37C.js";import{w as t}from"./index-BwGp4ABK.js";var n=t();function r({locale:t}){return(0,n.jsx)(e,{from:`image/png`,to:`image/webp`,locale:t})}export{r as default};
